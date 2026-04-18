@@ -1,6 +1,6 @@
 # Sistema de Acesso ao Evento
 
-Sistema simples em Python para controle de entrada com verificação de idade e VIP.
+Sistema simples em Python para controle de entrada com verificação de idade e identificação de convidados VIP.
 
 ## Funcionalidades
 - Verificação de idade (18+)
